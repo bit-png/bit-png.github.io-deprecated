@@ -8,6 +8,8 @@ description: > # this means to ignore newlines until "baseurl:"
 url: "https://bit-png.github.io/" # the base hostname & protocol for your site
 # host: 0.0.0.0
 
+# crucial (not in original but still crucial)
+remote_theme: knhash/jekyllBear
 
 #########################
 # more settings
