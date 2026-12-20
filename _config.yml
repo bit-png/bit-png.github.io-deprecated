@@ -1,54 +1,13 @@
-# Site settings
-title: disassembled
-email: 
-masthead_title: ""
-links:
-   - about: "about"
+###########
+# site.title
 
-remove-ads: true
-   
+title: disassembled
 description: > # this means to ignore newlines until "baseurl:"
   random thoughts on technology and life from someone qualified to speak on neither
-#baseurl: "/arctic-fox-theme" # the subpath of your site, e.g. /blog/
-url: "https://bit-png.github.io"  # the base hostname & protocol for your site
-url-pretty: "https://bit-png.github.io"  # testing the footer, really
-  
-#remote_theme: pages-themes/tactile@v0.2.0
-#remote_theme: pages-themes/hacker@v0.2.0
-#remote_theme: Huxpro/huxpro.github.io
+# baseurl: "/jekyllBear" # the subpath of your site, e.g. /blog/
+url: "https://bit-png.github.io/" # the base hostname & protocol for your site
+# host: 0.0.0.0
 
-# This one is okay but it doesn't have a dark mode unless you pay.
-# Note: Most of my edits until now have been made on this theme,
-# so switching from it may have consequences
-# remote_theme: daattali/beautiful-jekyll@6.0.1
-
-remote_theme: knhash/jekyllBear
-
-# I dislike this one. 
-# remote_theme: mmistakes/minimal-mistakes
-
-# Note: If we opt to use Beautiful-jekyll in the future, this is what the navbar config would be...
-# (If we continue using minimal-mistakes, it's in the _data folder)
-###############################################
-# --- List of links in the navigation bar --- #
-###############################################
-navbar-links:
-  About Me: "about"
-  Resources:
-    - Beautiful Jekyll: "https://beautifuljekyll.com"
-    - Learn markdown: "https://www.markdowntutorial.com/"
-
-plugins:
-- jekyll-remote-theme # add this line to the plugins list if you already have one
-# The rest of these are allegedly for minimal-mistakes. Although the top one is the only one I probably need.
-#- jekyll-include-cache
-#- jekyll-feed
-#- jekyll-seo-tag
-#- jekyll-sitemap
-
-
-
-# Adding this for jekyllBear.
 
 #########################
 # more settings
@@ -107,5 +66,3 @@ links:
 # Add links for more focus here
 special_links:
   "Search": https://duckduckgo.com
-
-# End of the things I added (to this file) for jekyllBear
